@@ -1,0 +1,20 @@
+body{
+  background-color: bisque;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  height: 65vh;
+ align-content: Center ;
+  align-items: Center;
+  width:80%;
+  
+}
+button{
+  height: 40px;
+  width: 100px;
+}
+.dark{
+  background-color: black;
+  color: white;
+}
